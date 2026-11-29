@@ -93,3 +93,12 @@ You do not need to force every function into every part of the report. Choose th
 PY014 concludes **Phase 5 — Pythonic Data Processing**.
 
 The next phase moves from processing collections towards solving string and algorithmic problems. Before starting Phase 6, make sure you can explain the difference between an iterable and an iterator, and why an iterator can be exhausted.
+
+## Coming Next: PY015 — Strings and Character Frequency
+
+Phase 6 begins with **PY015**, where we will move into string-focused problem solving. The main topics will be:
+
+- Advanced string manipulation
+- Character frequency problems
+
+You will start analysing and transforming text, then use character counts to solve practical problems. This is the first step towards the anagrams, palindromes, substring, and pattern-matching challenges that follow.
