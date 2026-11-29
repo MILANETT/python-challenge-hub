@@ -89,6 +89,10 @@ def display_report():
             f"{member['challenges_completed']} challenges"
         )
 
+    print("\n1b. Members ordered by study time (ascending)")
+    for member in ranked_by_study_time:
+        print(f"{member['name']} — {member['minutes_studied']} minutes")
+
     print("\n2. Condition checks")
     print("Any member studied at least 300 minutes:", any_studied_300)
     print("All members completed at least 3 challenges:", all_completed_3)
