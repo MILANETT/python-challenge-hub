@@ -64,7 +64,7 @@ The team must avoid trying to retrieve records that no longer exist.
 The team wants to generate a stream containing only members who have studied for at least 200 minutes.
 
 1. Create a generator expression for the qualifying member records.
-2. Convert the generator into an iterator if necessary, then retrieve the first qualifying record using `next()`.
+2. Retrieve the first qualifying record using `next()`. (A generator expression already produces an iterator.)
 3. Continue retrieving the remaining qualifying records.
 4. Explain why consuming a generator or iterator changes what can be retrieved next.
 
