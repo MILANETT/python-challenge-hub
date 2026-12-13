@@ -17,6 +17,7 @@ names = list(map(lambda member: member["name"], members))
 reversed_names = list(reversed(names))
 
 print("Names in reverse order:", reversed_names)
+print("Original members list:", members)
 print("Original names:", names)
 
 
